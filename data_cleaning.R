@@ -54,7 +54,7 @@ regionZ$PH[regionZ$PH == "yes often"] <- 1
 regionZ$PH[regionZ$PH == "Yes often"] <- 1
 regionZ$PH <- as.factor(regionZ$PH)
 regionZ$MH <- as.factor(regionZ$MH)
-regionZ$Belief <- as.factor(regionZ$Belief)
+regionZ$Belief <- as.numeric(regionZ$Belief) # changing to numeric
 str(regionZ)
 
 
@@ -70,7 +70,7 @@ regionA$MH <- as.factor(regionA$MH)
 
 regionA$Belief[regionA$Belief == "N"] <- 0
 regionA$Belief[regionA$Belief == "Y"] <- 1
-regionA$Belief <- as.factor(regionA$Belief)
+regionA$Belief <- as.numeric(regionA$Belief)
 
 str(regionA)
 
@@ -85,7 +85,7 @@ regionB$MH <- as.factor(regionB$MH)
 
 regionB$Belief[regionB$Belief == "N"] <- 0
 regionB$Belief[regionB$Belief == "Y"] <- 1
-regionB$Belief <- as.factor(regionB$Belief)
+regionB$Belief <- as.numeric(regionB$Belief)
 
 str(regionB)
 
@@ -101,7 +101,7 @@ regionP$MH <- as.factor(regionP$MH)
 
 regionP$Belief[regionP$Belief == "N"] <- 0
 regionP$Belief[regionP$Belief == "Y"] <- 1
-regionP$Belief <- as.factor(regionP$Belief)
+regionP$Belief <- as.numeric(regionP$Belief)
 
 str(regionP)
 
@@ -117,7 +117,7 @@ regionSE$MH <- as.factor(regionSE$MH)
 
 regionSE$Belief[regionSE$Belief == "N"] <- 0
 regionSE$Belief[regionSE$Belief == "Y"] <- 1
-regionSE$Belief <- as.factor(regionSE$Belief)
+regionSE$Belief <- as.numeric(regionSE$Belief)
 
 str(regionSE)
 
