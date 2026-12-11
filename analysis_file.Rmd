@@ -3,7 +3,6 @@ title: "Analysis file"
 author: "Genevieve Depke, Cat Parry, George Williams"
 output: html_document
 date: "2026-12-11"
-bibliography: references.bib
 ---
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE, eval = TRUE)
