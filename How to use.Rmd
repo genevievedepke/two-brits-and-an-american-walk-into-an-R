@@ -10,11 +10,27 @@ bibliography: references.bib
 knitr::opts_chunk$set(echo = TRUE)
 ```
 
+## Getting Started
+
+Start by opening the data_cleaning.R and following the 'data cleaning' steps below. Then open analysis_file.R and follow the 'data analysis' steps below.
+
+Note that you will find the answers to the three research questions in the 'data analysis' file and below.
+
 ## Data Cleaning
-#### Setting up
 
 1. Start by setting the working directory using `setwd()`
-2. Move your data into the project folder. Replace "" with your csv name.
+2. Move your data into the project folder. Replace "TEAM-DATA.xlsx" with your csv name.
+3. Make sure that you have installed the following packages before running the code.
+
+``` r
+install.packages("openxlsx")
+install.packages("dplyr")
+```
+
+## Data analysis
+
+
+
 
 
 
