@@ -12,14 +12,15 @@ knitr::opts_chunk$set(echo = TRUE)
 
 ## Getting Started
 
-Start by opening the data_cleaning.R and following the 'data cleaning' steps below. Then open analysis_file.R and follow the 'data analysis' steps below.
+Start by opening the data_cleaning.R and following the 'data cleaning' steps below. Then open analysis_file.Rmd and follow the 'data analysis' steps below.
 
 Note that you will find the answers to the three research questions in the 'data analysis' file and below.
 
 ## Data Cleaning
 
 1. Start by setting the working directory using `setwd()`
-2. Move your data into the project folder. Replace "TEAM-DATA.xlsx" with your csv name.
+2. Move your team data as well as the downloaded data into the project folder. Rename the file with your teams data to "TEAM-DATA.xlsx".
+3. Your TEAM-DATA.xlsx file should start in the format with columns including "Age", "Physical.health.issue", "Mental.health.issue", "Belief". These are the columns which will be binded with the other data sets and will be renamed in due course. The data in the "Physical.health.issue" column should be in the format "O" for no, "yes often" and "yes sometimes". Mental.health.issue and Belief should be in the format "0" for no and "1" for yes.
 3. Make sure that you have installed the following packages before running the code.
 
 ``` r
@@ -28,6 +29,14 @@ install.packages("dplyr")
 ```
 
 ## Data analysis
+
+1. Install the following package
+
+``` r
+install.packages("stats")
+```
+
+2. Look in this file for the answers to the questions.
 
 
 
