@@ -1,0 +1,19 @@
+---
+title: "Data cleaning document"
+author: "Genevieve Depke, Cat Parry, George Williams"
+date: "2026-12-11"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## R Markdown
+
+## this is a test for the best group ever!
+
+```{r cars}
+summary(cars)
+```
+
