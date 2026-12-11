@@ -11,11 +11,19 @@ knitr::opts_chunk$set(echo = TRUE)
 
 ## R Markdown
 
-## this is a test for the best group ever!
+## this is our data cleaning file
 
-```{r cars}
+# this is where we are loading in the data
+
+```{r }
 
 #loading in the data
+library("openxlsx")
+
+# team data from working directory
+regionZ <- read.xlsx("TEAM-DATA.xlsx")
+
+
 
 
 ```
