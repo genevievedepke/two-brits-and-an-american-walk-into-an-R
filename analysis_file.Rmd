@@ -29,6 +29,7 @@ We find that there is a significant (p = 0.0374) association between having a me
 Calculate prevalence
 ```{r}
 prev <- sum(data_full$PH == "1", na.rm = TRUE)/nrow(data_full)
+print(prev)
 ```
 xtabs of data
 ```{r}
