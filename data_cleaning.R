@@ -13,7 +13,7 @@ regionSE <- read.xlsx("SouthEast.xlsx")
 
 
 
-# looking to see what the data looks like
+# modifying the data so that columns are the same names
 
 # adding in a column for region Z data 
 regionZ$Region <- "Z"
@@ -22,16 +22,16 @@ regionZ$Region <- "Z"
 regionZ$PH <- regionZ$Physical.health.issue
 regionZ$MH <-regionZ$Mental.health.issue
 
-# including only columns in common and of interest
-regionZ <- regionZ[,c("Age" ,"PH" ,"MH", "Belief", "Region")]
-regionA <- regionA[,c("Age" ,"PH" ,"MH", "Belief", "Region")]
-regionB <- regionB[,c("Age" ,"PH" ,"MH", "Belief", "Region")]
-regionP <- regionP[,c("Age" ,"PH" ,"MH", "Belief", "Region")]
 
 #have to change names of columns for SE
 regionSE$PH <- regionSE$Phusical
 regionSE$MH <- regionSE$Mental
 
+# including only columns in common and of interest
+regionZ <- regionZ[,c("Age" ,"PH" ,"MH", "Belief", "Region")]
+regionA <- regionA[,c("Age" ,"PH" ,"MH", "Belief", "Region")]
+regionB <- regionB[,c("Age" ,"PH" ,"MH", "Belief", "Region")]
+regionP <- regionP[,c("Age" ,"PH" ,"MH", "Belief", "Region")]
 regionSE <- regionSE[,c("Age" ,"PH" ,"MH", "Belief", "Region")]
 
 
@@ -48,17 +48,17 @@ nrow(regionZ)
 
 ## making all the variables the same type 
 
-# cleaning data Z
+
+# region Z ()
 regionZ$PH[regionZ$PH == "yes sometimes"] <- 1
 regionZ$PH[regionZ$PH == "yes often"] <- 1
 regionZ$PH[regionZ$PH == "Yes often"] <- 1
 regionZ$PH <- as.factor(regionZ$PH)
 regionZ$MH <- as.factor(regionZ$MH)
-regionZ$Belief <- as.numeric(regionZ$Belief) # changing to numeric
 str(regionZ)
 
 
-#
+# region A
 str(regionA)
 regionA$PH[regionA$PH == "N"] <- 0
 regionA$PH[regionA$PH == "Y"] <- 1
@@ -71,6 +71,7 @@ regionA$MH <- as.factor(regionA$MH)
 regionA$Belief[regionA$Belief == "N"] <- 0
 regionA$Belief[regionA$Belief == "Y"] <- 1
 regionA$Belief <- as.numeric(regionA$Belief)
+
 
 str(regionA)
 
@@ -89,6 +90,7 @@ regionB$Belief <- as.numeric(regionB$Belief)
 
 str(regionB)
 
+
 #REGION P
 
 regionP$PH[regionP$PH == "No"] <- 0
@@ -104,6 +106,7 @@ regionP$Belief[regionP$Belief == "Y"] <- 1
 regionP$Belief <- as.numeric(regionP$Belief)
 
 str(regionP)
+
 
 #REGION SE
 
@@ -131,8 +134,8 @@ nrow(regionA) + nrow(regionB) + nrow(regionP) + nrow(regionSE) + nrow(regionZ) #
 nrow(data_full) # actual number of rows
 
 # checking the NAs
-summary(data_full)
-
+summary(data_full) # still two NAs, will have to decide how to use them when deciding analysis (can use na.omit or na.rm + TRUE)
+write.csv(data_full, "data_full.csv")
 
 
 
