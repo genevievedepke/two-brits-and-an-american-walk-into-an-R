@@ -56,3 +56,6 @@ src/*.dll
 
 # csv
 *.csv
+
+# xlsx
+*.xlsx
