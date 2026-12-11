@@ -3,7 +3,6 @@ title: "How to use our files"
 author: "Genevieve Depke, Cat Parry, George Williams"
 output: html_document
 date: "2026-12-11"
-bibliography: references.bib
 ---
 
 ```{r setup, include=FALSE}
