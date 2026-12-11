@@ -14,6 +14,32 @@ knitr::opts_chunk$set(echo = TRUE)
 ## this is a test for the best group ever!
 
 ```{r cars}
-summary(cars)
+
+#loading in the data
+
+
 ```
+
+
+```{r}
+# looking to see what the data looks like
+
+
+```
+
+
+```{r}
+# removing NAs
+
+
+```
+
+```{r}
+# combining variables
+
+
+```
+
+
+
 
