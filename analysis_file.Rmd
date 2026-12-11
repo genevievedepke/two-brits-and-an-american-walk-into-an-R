@@ -5,8 +5,36 @@ output: html_document
 date: "2026-12-11"
 bibliography: references.bib
 ---
-
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE, eval = TRUE)
 ```
+First we load the cleaned dataset and libraries.
+```{r}
+library(stats)
+data_full <- read.csv("data_full.csv")
+```
 
+## Task 1
+We run a generalised linear regression model.
+
+```{r}
+fit_glm <- glm(Belief ~ PH + MH + Age + Region, data = na.omit(data_full))
+summary(fit_glm)
+```
+
+We find that there is a significant (p = 0.0374) association between having a mental health issue and believing their condition will get worse while waiting for treatment.
+
+## Task 2
+# Assess the prevalence of health issues in the cohort (adjusting for factors).
+Calculate prevalence
+```{r}
+prev <- sum(data_full$PH == "1", na.rm = TRUE)/nrow(data_full)
+```
+xtabs of data
+```{r}
+tab1 <- xtabs(Belief ~ MH, data = data_full)
+
+tab2 <- xtabs(Belief ~ MH + PH + Age + Region, data = data_full, drop.unused.levels = TRUE)
+df_nonzero <- subset(as.data.frame(tab2), Freq > 0)
+```
+Further analysis required.
