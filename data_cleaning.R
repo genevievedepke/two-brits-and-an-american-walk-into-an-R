@@ -36,26 +36,17 @@ regionSE <- regionSE[,c("Age" ,"PH" ,"MH", "Belief", "Region")]
 
 
 
-
-
-# makes sure counts are okay before combind
-nrow(regionA) # CODE THIS LATER
-nrow(regionB)
-nrow(regionP)
-nrow(regionSE)
-nrow(regionZ)
-
-
 ## making all the variables the same type 
 
 
-# region Z ()
+# region Z
 regionZ$PH[regionZ$PH == "yes sometimes"] <- 1
 regionZ$PH[regionZ$PH == "yes often"] <- 1
 regionZ$PH[regionZ$PH == "Yes often"] <- 1
 regionZ$PH <- as.factor(regionZ$PH)
 regionZ$MH <- as.factor(regionZ$MH)
-str(regionZ)
+str(regionZ) # checking to see that the structures are okay to combine later on using rbind
+
 
 
 # region A
@@ -135,7 +126,7 @@ nrow(data_full) # actual number of rows
 
 # checking the NAs
 summary(data_full) # still two NAs, will have to decide how to use them when deciding analysis (can use na.omit or na.rm + TRUE)
-write.csv(data_full, "data_full.csv")
+write.csv(data_full, "data_full.csv") #export the data to csv file which will be used in the analysis file
 
 
 
